@@ -1,6 +1,6 @@
 # BPO · BLUE PROTOCOL 离线启动器 / Offline Launcher
 
-[中文](#中文) · [English](#english)
+[中文](#中文) · [English](#english) · [Discord](https://discord.gg/bddyxBvK7S)
 
 ## 中文
 
@@ -9,6 +9,7 @@ BPLocalRun v0.2.20（支持离线单机与在线联机），数据包 2026.11.24
 下载：**[BPO-v0.2.20.zip](https://github.com/epstomai/BPO/releases/download/v0.2.20/BPO-v0.2.20.zip)**
 （启动器、使用说明和数据包都在里面）
 国内下载慢：[加速下载](https://bpo.knia.top/BPO-v0.2.20.zip)（同一个 zip）
+社区交流：**[加入 Discord](https://discord.gg/bddyxBvK7S)**
 
 ### 需要准备
 
@@ -62,6 +63,7 @@ BPLocalRun v0.2.20 (offline single-player & online multiplayer), data pack 2026.
 
 Download: **[BPO-v0.2.20.zip](https://github.com/epstomai/BPO/releases/download/v0.2.20/BPO-v0.2.20.zip)**
 (the launcher, this guide and the data pack are all inside).
+Community & Support: **[Join Discord](https://discord.gg/bddyxBvK7S)**
 
 The launcher speaks English, Japanese and Simplified Chinese and follows the system language;
 change it under **Settings** → **Interface language**.
