@@ -4,11 +4,11 @@
 
 ## 中文
 
-BPLocalRun 离线版 v0.2.19，数据包 2026.11.24。
+BPLocalRun v0.2.20（支持离线单机与在线联机），数据包 2026.11.24。
 
-下载：**[BPO-v0.2.19.zip](https://github.com/epstomai/BPO/releases/download/v0.2.19/BPO-v0.2.19.zip)**
+下载：**[BPO-v0.2.20.zip](https://github.com/epstomai/BPO/releases/download/v0.2.20/BPO-v0.2.20.zip)**
 （启动器、使用说明和数据包都在里面）
-国内下载慢：[加速下载](https://bpo.knia.top/BPO-v0.2.19.zip)（推荐）或 [夸克网盘](https://pan.quark.cn/s/4ddd3e4a9ec5)，都是同一个 zip，不用提取码
+国内下载慢：[加速下载](https://bpo.knia.top/BPO-v0.2.20.zip)（同一个 zip）
 
 ### 需要准备
 
@@ -21,19 +21,19 @@ BPLocalRun 离线版 v0.2.19，数据包 2026.11.24。
 
 ### 安装
 
-1. 新建一个文件夹（不要放在 Program Files 里），把 BPO-v0.2.19.zip 解压进去，
+1. 新建一个文件夹（不要放在 Program Files 里），把 BPO-v0.2.20.zip 解压进去，
    里面是 BPLocalRun.exe、使用说明.txt 和数据包 bplr-data-2026.11.24.zip（数据包不用解压）。
 2. 客户端文件夹（里面有 BLUEPROTOCOL.exe、BLUEPROTOCOL、Engine）放在同一个文件夹里
    或它的上级，启动器会自动找到；找不到就在「设置与更新」里选择。
    客户端目录要可写：汉化等 MOD 的 pak 会放进 `BLUEPROTOCOL\Content\Paks\~mods`。
 3. 打开 BPLocalRun.exe。第一次会导入（或下载）数据包并自动重启。
-4. 注册一个本机账号（只存在这台电脑上），点「开始游戏」。没有角色时会走原版开场并创建角色。
+4. 注册并登录账号，在页面底部「模式」选「离线」（本地存档，默认）或「在线」（云端存档 + 同图联机），点「开始游戏」。没有角色时会走原版开场并创建角色。
 
 杀毒软件：启动器会把 OrbitCore.dll、xinput1_3.dll、dwmapi.dll（UE4SS）放进游戏目录并随游戏加载，
 可能被误报。被拦截时把本文件夹和客户端文件夹加入白名单。
 
-联网：启动时访问 GitHub 检查和下载更新（「设置与更新」里可以关掉）；
-点「发送给作者」时上传反馈包。没有在线模式、没有联机，账号和存档都在本机。
+联网：启动时访问 GitHub / 国内镜像检查和下载更新（「设置与更新」里可以关掉）；
+点「发送给作者」时上传反馈包。仅当选择「在线」模式或开启内置联机 MOD 时会连接多人同步服务器。
 
 ### 规则
 
@@ -58,9 +58,9 @@ BPLocalRun 离线版 v0.2.19，数据包 2026.11.24。
 
 ## English
 
-BPLocalRun offline edition v0.2.19, data pack 2026.11.24.
+BPLocalRun v0.2.20 (offline single-player & online multiplayer), data pack 2026.11.24.
 
-Download: **[BPO-v0.2.19.zip](https://github.com/epstomai/BPO/releases/download/v0.2.19/BPO-v0.2.19.zip)**
+Download: **[BPO-v0.2.20.zip](https://github.com/epstomai/BPO/releases/download/v0.2.20/BPO-v0.2.20.zip)**
 (the launcher, this guide and the data pack are all inside).
 
 The launcher speaks English, Japanese and Simplified Chinese and follows the system language;
@@ -78,7 +78,7 @@ change it under **Settings** → **Interface language**.
 
 ### Installation
 
-1. Make a new folder (not under Program Files) and extract BPO-v0.2.19.zip into it.
+1. Make a new folder (not under Program Files) and extract BPO-v0.2.20.zip into it.
    It holds BPLocalRun.exe, this guide as a text file and the data pack bplr-data-2026.11.24.zip
    (leave the data pack zipped).
 2. Put the client folder (the one with BLUEPROTOCOL.exe, BLUEPROTOCOL and Engine) in the
@@ -88,16 +88,16 @@ change it under **Settings** → **Interface language**.
    `BLUEPROTOCOL\Content\Paks\~mods`.
 3. Open BPLocalRun.exe. The first start imports (or downloads) the data pack and restarts
    the launcher.
-4. **Register** a local account (it exists on this computer only) and press **Start game**.
+4. **Register** and log in, choose **Offline** (local saves, default) or **Online** (cloud saves & multiplayer) at the bottom, and press **Start game**.
    Without a character you play the original opening and create one.
 
 Antivirus: the launcher puts OrbitCore.dll, xinput1_3.dll and dwmapi.dll (UE4SS) into the
 game folder, where the game loads them; some antivirus programs flag them. If they are
 blocked, add this folder and the client folder to the exclusions.
 
-Network: at start the launcher asks GitHub for updates (can be turned off under
-**Settings**); **Send to author** uploads a feedback package. There is no online mode and
-no multiplayer; accounts and saves stay on this computer.
+Network: at start the launcher checks GitHub / public mirror for updates (can be turned off
+under **Settings**); **Send to author** uploads a feedback package. The game connects to the
+multiplayer sync server when using **Online** mode or the built-in multiplayer mod.
 
 ### Rules
 
