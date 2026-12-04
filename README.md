@@ -4,11 +4,11 @@
 
 ## 中文
 
-BPLocalRun v0.2.22（支持离线单机与在线联机），数据包 2026.11.30。
+BPLocalRun v0.2.23（支持离线单机与在线联机），数据包 2026.12.04。
 
-下载：**[BPO-v0.2.22.zip](https://github.com/epstomai/BPO/releases/download/v0.2.22/BPO-v0.2.22.zip)**
+下载：**[BPO-v0.2.23.zip](https://github.com/epstomai/BPO/releases/download/v0.2.23/BPO-v0.2.23.zip)**
 （启动器、使用说明和数据包都在里面）
-国内下载慢：[加速下载](https://bpo.knia.top/BPO-v0.2.22.zip)（推荐）或 [夸克网盘](https://pan.quark.cn/s/48cc641e47f4)，都是同一个 zip，不用提取码
+国内下载慢：[加速下载](https://bpo.knia.top/BPO-v0.2.23.zip)（推荐）或 [夸克网盘](https://pan.quark.cn/s/04d463acf169)，都是同一个 zip，不用提取码
 社区交流：**[加入 Discord](https://discord.gg/bddyxBvK7S)**
 
 ### 需要准备
@@ -22,8 +22,8 @@ BPLocalRun v0.2.22（支持离线单机与在线联机），数据包 2026.11.30
 
 ### 安装
 
-1. 新建一个文件夹（不要放在 Program Files 里），把 BPO-v0.2.22.zip 解压进去，
-   里面是 BPLocalRun.exe、使用说明.txt 和数据包 bplr-data-2026.11.30.zip（数据包不用解压）。
+1. 新建一个文件夹（不要放在 Program Files 里），把 BPO-v0.2.23.zip 解压进去，
+   里面是 BPLocalRun.exe、使用说明.txt 和数据包 bplr-data-2026.12.04.zip（数据包不用解压）。
 2. 客户端文件夹（里面有 BLUEPROTOCOL.exe、BLUEPROTOCOL、Engine）放在同一个文件夹里
    或它的上级，启动器会自动找到；找不到就在「设置与更新」里选择。
    客户端目录要可写：汉化等 MOD 的 pak 会放进 `BLUEPROTOCOL\Content\Paks\~mods`。
@@ -59,9 +59,9 @@ BPLocalRun v0.2.22（支持离线单机与在线联机），数据包 2026.11.30
 
 ## English
 
-BPLocalRun v0.2.22 (offline single-player & online multiplayer), data pack 2026.11.30.
+BPLocalRun v0.2.23 (offline single-player & online multiplayer), data pack 2026.12.04.
 
-Download: **[BPO-v0.2.22.zip](https://github.com/epstomai/BPO/releases/download/v0.2.22/BPO-v0.2.22.zip)**
+Download: **[BPO-v0.2.23.zip](https://github.com/epstomai/BPO/releases/download/v0.2.23/BPO-v0.2.23.zip)**
 (the launcher, this guide and the data pack are all inside).
 Community & Support: **[Join Discord](https://discord.gg/bddyxBvK7S)**
 
@@ -80,8 +80,8 @@ change it under **Settings** → **Interface language**.
 
 ### Installation
 
-1. Make a new folder (not under Program Files) and extract BPO-v0.2.22.zip into it.
-   It holds BPLocalRun.exe, this guide as a text file and the data pack bplr-data-2026.11.30.zip
+1. Make a new folder (not under Program Files) and extract BPO-v0.2.23.zip into it.
+   It holds BPLocalRun.exe, this guide as a text file and the data pack bplr-data-2026.12.04.zip
    (leave the data pack zipped).
 2. Put the client folder (the one with BLUEPROTOCOL.exe, BLUEPROTOCOL and Engine) in the
    same folder or one of its parents and the launcher finds it; otherwise choose it under
