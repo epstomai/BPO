@@ -8,7 +8,7 @@ BPLocalRun v0.2.28（支持离线单机与在线联机），数据包 2026.12.08
 
 下载：**[BPO-v0.2.28.zip](https://github.com/epstomai/BPO/releases/download/v0.2.28/BPO-v0.2.28.zip)**
 （启动器、使用说明和数据包都在里面）
-国内下载慢：[加速下载](https://bpo.knia.top/BPO-v0.2.28.zip)（同一个 zip）
+国内下载慢：[加速下载](https://bpo.knia.top/BPO-v0.2.28.zip)（推荐）或 [夸克网盘](https://pan.quark.cn/s/81df31aa10fd)，都是同一个 zip，不用提取码
 社区交流：**[加入 Discord](https://discord.gg/bddyxBvK7S)**
 
 ### 需要准备
